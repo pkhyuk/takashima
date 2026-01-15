@@ -1,0 +1,16 @@
+<svg width="690" height="188" viewBox="0 0 690 188" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mark { fill: #2f4474; }
+    .ring { fill: none; stroke: #2f4474; stroke-width: 12; }
+    .wordmark { fill: #2f4474; font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif; font-weight: 600; font-size: 52px; letter-spacing: 2px; }
+  </style>
+  <g transform="translate(36 20)">
+    <circle class="ring" cx="74" cy="74" r="62" />
+    <rect class="mark" x="40" y="30" width="68" height="12" rx="2" />
+    <rect class="mark" x="44" y="56" width="12" height="66" rx="2" />
+    <rect class="mark" x="68" y="40" width="12" height="82" rx="2" />
+    <rect class="mark" x="92" y="56" width="12" height="66" rx="2" />
+    <rect x="70" y="30" width="8" height="12" fill="#ffffff" />
+  </g>
+  <text class="wordmark" x="190" y="106">株式会社 タカシマ</text>
+</svg>

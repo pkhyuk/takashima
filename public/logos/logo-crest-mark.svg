@@ -1,0 +1,5 @@
+<svg width="320" height="120" viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="36" fill="none" stroke="#0A1E3A" stroke-width="6"/>
+  <path d="M40 48 H80 M50 70 H70" stroke="#0A1E3A" stroke-width="6" stroke-linecap="square"/>
+  <text x="120" y="70" font-family="Noto Sans JP, sans-serif" font-size="28" fill="#0A1E3A">株式会社タカシマ</text>
+</svg>

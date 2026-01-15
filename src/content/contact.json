@@ -1,0 +1,12 @@
+{
+  "title": "お問い合わせ",
+  "intro": "お電話またはメールフォームよりお気軽にお問い合わせください。",
+  "note": "内容を確認の上、担当よりご連絡いたします。",
+  "fields": [
+    { "label": "お名前", "name": "name" },
+    { "label": "ふりがな", "name": "kana" },
+    { "label": "メールアドレス", "name": "email" },
+    { "label": "電話番号", "name": "phone" },
+    { "label": "お問い合わせ内容", "name": "message", "type": "textarea" }
+  ]
+}

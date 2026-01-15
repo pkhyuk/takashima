@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mark { fill: #2f4474; }
+      .ring { fill: none; stroke: #2f4474; stroke-width: 16; }
+    </style>
+  </defs>
+  <circle class="ring" cx="100" cy="100" r="80" />
+  <!-- top ring gap -->
+  <rect x="92" y="10" width="16" height="24" fill="#ffffff" />
+
+  <!-- inner symbol -->
+  <path class="mark" d="M65 48 L135 48 L112 70 L100 84 L88 70 Z" />
+  <rect class="mark" x="56" y="86" width="14" height="72" rx="2" />
+  <rect class="mark" x="93" y="72" width="14" height="86" rx="2" />
+  <rect class="mark" x="130" y="86" width="14" height="72" rx="2" />
+</svg>

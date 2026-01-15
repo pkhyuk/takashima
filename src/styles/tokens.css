@@ -1,0 +1,29 @@
+:root {
+  --color-navy: #0a1e3a;
+  --color-ink: #0e1a2a;
+  --color-offwhite: #f6f2eb;
+  --color-concrete: #b9b9b9;
+  --color-paper: #ffffff;
+  --color-line: rgba(14, 26, 42, 0.12);
+  --color-copper: #a56a3a;
+  --color-vermillion: #b44a3a;
+  --color-brass: #b79a5a;
+
+  --font-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  --font-en: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+
+  --max-width: 1200px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --shadow-soft: 0 12px 24px rgba(10, 30, 58, 0.08);
+}

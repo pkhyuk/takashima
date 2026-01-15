@@ -1,0 +1,20 @@
+{
+  "companyName": "株式会社タカシマ",
+  "phone": "078-272-1135",
+  "address": "兵庫県神戸市中央区磯辺通4丁目6-17 アクトワン第2ビル",
+  "nav": [
+    { "label": "ホーム", "path": "/" },
+    { "label": "型枠部門", "path": "/formwork" },
+    { "label": "塗装・防水部門", "path": "/waterproofing" },
+    { "label": "リフォーム部門", "path": "/renovation" },
+    { "label": "会社概要", "path": "/company" },
+    { "label": "お問い合わせ", "path": "/contact" }
+  ],
+  "labels": {
+    "company": "Company",
+    "services": "Services",
+    "technology": "Technology",
+    "trust": "Trust",
+    "contact": "Contact"
+  }
+}

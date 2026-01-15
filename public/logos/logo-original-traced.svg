@@ -1,0 +1,29 @@
+<svg width="300" height="300" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mark { fill: #2f4474; }
+    </style>
+  </defs>
+  <!-- Outer ring with top gap -->
+  <path class="mark" fill-rule="evenodd" d="
+    M50,4
+    A46,46 0 1 1 49.999,4
+    M50,14
+    A36,36 0 1 0 50,14
+    M47,4
+    L53,4
+    L53,16
+    L47,16 Z
+  "/>
+  <!-- Inner Y structure -->
+  <path class="mark" d="
+    M34 31
+    L66 31
+    L56 40
+    L50 46
+    L44 40 Z
+  "/>
+  <rect class="mark" x="30" y="48" width="8" height="38" rx="2" />
+  <rect class="mark" x="46" y="44" width="8" height="42" rx="2" />
+  <rect class="mark" x="62" y="48" width="8" height="38" rx="2" />
+</svg>
